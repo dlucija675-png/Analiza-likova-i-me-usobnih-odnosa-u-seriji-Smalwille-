@@ -1,0 +1,6 @@
+{
+  "name": "Smallville Network Analysis",
+  "description": "Interaktivna analiza likova i međusobnih odnosa u kultnoj seriji Smallville pomoću mrežnog grafa, demografije i metrika socijalnih mreža.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
